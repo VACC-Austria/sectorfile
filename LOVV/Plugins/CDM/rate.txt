@@ -1,32 +1,32 @@
 # AIRPORT:A:ArrRwyList:NotArrRwyList:D:DepRwyList:NotDepRwyList:DependentRwyList:Rate_RateLvo_RunwayPressure
 
 # G1-G4
-LOWW:A:34:*:D:29,34:*:*:36_36_6,24_15_8
+LOWW:A:34:*:D:29,34:*:*:36_36_4,24_15_6
 
 # F1-F2
-LOWW:A:16:*:D:29,16:*:*:36_36_6,24_15_8
+LOWW:A:16:*:D:29,16:*:*:36_36_4,24_15_6
 
 # E
-LOWW:A:11:*:D:16:*:*:36_36_6
+LOWW:A:11:*:D:16:*:*:36_36_4
 
 # E2
-LOWW:A:11,16:*:D:16:*:*:28_18_8
+LOWW:A:11,16:*:D:16:*:*:28_18_5
 
 # F
-LOWW:A:16:*:D:29:*:*:36_36_6
+LOWW:A:16:*:D:29:*:*:36_36_4
 
 # G
-LOWW:A:34:*:D:29:*:*:36_36_6
+LOWW:A:34:*:D:29:*:*:36_36_4
 
 # NE
-LOWW:A:16:*:D:11:*:*:22_15_8
+LOWW:A:16:*:D:11:*:*:22_15_7
 
 # SRO
-LOWW:A:11:*:D:11:*:*:24_15_8
-LOWW:A:16:*:D:16:*:*:24_15_8
-LOWW:A:29:*:D:29:*:*:24_15_8
-LOWW:A:34:*:D:34:*:*:24_15_8
+LOWW:A:11:*:D:11:*:*:24_15_6
+LOWW:A:16:*:D:16:*:*:24_15_6
+LOWW:A:29:*:D:29:*:*:24_15_6
+LOWW:A:34:*:D:34:*:*:24_15_6
 
 # After CDM plugin fix of the 30-second TTOT window:
-# SRO: 23_15_8
-# G1-G4 and F1-F2: mixed runway 23_15_8
+# SRO: 23_15_7
+# G1-G4 and F1-F2: mixed runway 23_15_7
